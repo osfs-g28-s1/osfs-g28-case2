@@ -8,10 +8,10 @@ IHC_POS_03.tif,Positive,dab_area_pct,48.554
 IHC_TRT_01.tif,Treated,dab_area_pct,18.743
 IHC_TRT_02.tif,Treated,dab_area_pct,20.695
 IHC_TRT_03.tif,Treated,dab_area_pct,24.520
-IF_NEG_01.tif,Negative,mean_red,
-IF_POS_01.tif,Positive,mean_red,
-IF_TRT_01.tif,Treated,mean_red,
-VIAB_AFTER.tif,After,live_count,
-VIAB_AFTER.tif,After,dead_count,
-VIAB_BEFORE.tif,Before,live_count,
-VIAB_BEFORE.tif,Before,dead_count,
+IF_NEG_01.tif,Negative,mean_red,1.5784
+IF_POS_01.tif,Positive,mean_red,64.0450
+IF_TRT_01.tif,Treated,mean_red,28.8132
+VIAB_AFTER.tif,After,live_count,81
+VIAB_AFTER.tif,After,dead_count,45
+VIAB_BEFORE.tif,Before,live_count,123
+VIAB_BEFORE.tif,Before,dead_count,10
