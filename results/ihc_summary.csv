@@ -1,0 +1,10 @@
+lab,condition,mean,count
+Independent,Negative,0.0,3
+Independent,Positive,49.96,3
+Independent,Treated,21.319333333333333,3
+Northbridge,Negative,0.0018,2
+Northbridge,Positive,55.5091,3
+Northbridge,Treated,30.683733333333333,3
+Westhaven,Negative,35.60756666666666,3
+Westhaven,Positive,15.475766666666667,3
+Westhaven,Treated,11.7986,2
